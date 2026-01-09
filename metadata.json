@@ -1,0 +1,7 @@
+{
+  "name": "TrendTravel AI",
+  "description": "A multi-agent AI travel planner that scouts trending locations using real-time search and optimizes your daily itinerary with precise logistics and transport timing.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
